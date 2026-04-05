@@ -39,7 +39,7 @@ const BattleArena = () => {
               <p className="text-zinc-500 text-lg">Enter a prompt below to start the battle!</p>
            </div>
         ) : (
-          <div className="flex-1 flex flex-col overflow-hidden max-h-[calc(100vh-250px)]">
+          <div className="flex-1 flex flex-col customize-me  p-[1rem] overflow-auto max-h-[calc(100vh-250px)]">
             <SolutionsView data={battleData} />
             <ReasoningPanel data={battleData} />
           </div>

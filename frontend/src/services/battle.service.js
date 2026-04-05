@@ -1,19 +1,13 @@
 import { MOCK_BATTLE_DATA } from './mockData';
+import axios from 'axios'
 
-// TODO: Replace with actual backend API call when ready
-export const fetchBattleData = async () => {
+
+export const fetchBattleData = async (prompt) => {
   try {
-    // Simulate network delay
-    await new Promise(resolve => setTimeout(resolve, 800));
-    
-    // Simulate backend response
-    return MOCK_BATTLE_DATA;
-    
-    /* Example actual fetch:
-    const response = await fetch('/api/battle');
-    if (!response.ok) throw new Error('Network response failed');
-    return response.json();
-    */
+   
+   const response = await axios.post('http://localhost:3000/result',{problem:prompt});
+   if(response.data) return response.data.result
+   return MOCK_BATTLE_DATA
   } catch (error) {
     console.error("Failed to fetch battle data:", error);
     throw error;

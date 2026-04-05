@@ -7,7 +7,7 @@ const SolutionCard = ({ title, content, isHighlighted }) => {
   return (
     <div 
       className={`flex-1 flex flex-col h-[60vh] bg-zinc-900 border border-zinc-800 rounded-lg overflow-hidden transition-all duration-300 ${
-        isHighlighted ? 'ring-2 ring-emerald-500 shadow-[0_0_15px_rgba(16,185,129,0.3)]' : ''
+        isHighlighted ? 'ring-2 ring-emerald-500 ' : ''
       }`}
     >
       <div className="flex items-center justify-between px-4 py-3 bg-zinc-800/50 border-b border-zinc-800">

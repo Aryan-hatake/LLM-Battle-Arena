@@ -11,7 +11,6 @@ export const useBattleManager = () => {
     try {
       setLoading(true);
       setError(null);
-      // Pass prompt to service
       const data = await fetchBattleData(prompt);
       setBattleData(data);
     } catch (err) {
